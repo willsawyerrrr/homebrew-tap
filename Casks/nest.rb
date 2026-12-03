@@ -1,6 +1,6 @@
 cask "nest" do
-  version "0.70.2"
-  sha256 "f288db4a529dd5db573d5d3b9463c773936c2a45d758d4178c835cd553a568f3"
+  version "0.70.3"
+  sha256 "b9a1e0027b303809025305602c28b96119ac04b8355a01205e3447f159f01267"
 
   url "https://github.com/willsawyerrrr/nest/releases/download/v#{version}/Nest.zip"
   name "Nest"
