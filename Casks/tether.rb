@@ -1,6 +1,6 @@
 cask "tether" do
-  version "0.12.5"
-  sha256 "a745a84a11bc26c9a10716ddacb575ef3b82396aa1ca21db9e8bdd370cf6dfbe"
+  version "0.13.0"
+  sha256 "3316efd500a0eba68bd52bd18a0fd3e5a67e8cf39453f5896e2da13560a72428"
 
   url "https://github.com/willsawyerrrr/tether/releases/download/v#{version}/Tether.zip"
   name "Tether"
